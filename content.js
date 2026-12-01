@@ -97,4 +97,45 @@ window.PORTFOLIO = {
       points: [
         "Diagnosed delivery handover failures affecting 3 in 10 orders and redesigned audit and handover steps around the rider journey, lifting handover rate from ~70% to ~90%.",
         "Supported scaling from ~850 to ~1,500 daily orders (76% growth) by modelling staffing against demand and resequencing picking and handover steps without dropping SLA.",
-        "Audited inventory to trace fill-rate misses
+        "Audited inventory to trace fill-rate misses to upstream stocking and data-sync gaps, raising fill rate from below 99.50% to 99.70–100%, while tracking 8+ daily KPIs for leadership.",
+        "Managed 20–30 associates and 70–80 delivery partners, partnering with Warehouse, IT, Fleet, and Central Ops to surface recurring app and process bugs."
+      ]
+    },
+    {
+      id: "exp-tcs",
+      role: "Systems Engineer",
+      company: "Tata Consultancy Services",
+      period: "Dec 2021 – Dec 2024",
+      place: "Bengaluru · Full-time",
+      points: [
+        "Triaged 15–20 daily banking production issues (300+/month) under SLA pressure, setting severity and coordinating Agile ceremonies with dev, QA, and business teams.",
+        "Analysed pipeline failures across SQL, Amazon Athena, Kafka, and Sumo Logic via PagerDuty, driving root-cause fixes and writing runbooks to cut repeat diagnosis time.",
+        "Built Twilio-based alerting for high-severity incidents so stakeholders received timely updates without interrupting engineers.",
+        "Supported the Karnataka Treasury K2 Dashboard by writing SQL reconciliation queries (100% audit accuracy) and coordinating UAT and releases."
+      ]
+    }
+  ],
+
+  education: [
+    {
+      degree: "B.E., Information Science & Engineering",
+      school: "AMC Engineering College (VTU), Bengaluru",
+      period: "2021"
+    }
+  ],
+
+  skills: [
+    { group: "Product", items: ["User research", "Problem discovery", "Root cause analysis", "MVP scoping", "Metric definition", "Agile / Scrum", "Stakeholder management"] },
+    { group: "Data", items: ["SQL", "Amazon Athena", "Advanced Excel", "Funnel analysis", "KPI tracking", "Python (scikit-learn)"] },
+    { group: "Tools", items: ["Node.js & Express", "Gemini API", "Groq API", "Sarvam AI", "MCP", "Vercel", "GitHub", "PagerDuty", "Sumo Logic", "Kafka", "Twilio"] }
+  ],
+
+  accomplishments: [],
+
+  team: [],
+
+  contact: {
+    title: "Get in touch",
+    text: "Hiring for a product role, or want to talk through a problem? Write to me."
+  }
+};
